@@ -1,4 +1,7 @@
 def count_descendants(name, tree):
+    """
+    The function counts the number of descendants
+    """
     total = 0
     if name in tree:
         for child in tree[name]:
